@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Banner - Turn-Based Tactics</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d1119; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas { display: block; width: min(100vw, 160vh); height: auto; box-shadow: 0 12px 48px rgba(0,0,0,.65); }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script src="src/config-units.js"></script>
+<script src="src/map-terrain.js"></script>
+<script src="src/pathfinding-move-range.js"></script>
+<script src="src/combat-damage-preview.js"></script>
+<script src="src/abilities.js"></script>
+<script src="src/enemy-ai.js"></script>
+<script src="src/render-board.js"></script>
+<script src="src/render-units.js"></script>
+<script src="src/hud-turn-order.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
